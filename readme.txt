@@ -1,3 +1,5 @@
 Git is a distributed version control system.
 Git is free software.
 try one
+try two
+Git has a mutable index called stage.
